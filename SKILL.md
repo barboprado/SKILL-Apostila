@@ -65,6 +65,7 @@ Build the handout, then report the saved path(s).
 - Use the material's own content as the primary source; do not invent facts. Anything not from the material is external and must be marked as above.
 - Reuse the **original figures/charts/diagrams** from the material when relevant (extract them as images and embed them as base64 `data:` URIs). Create new inline **SVG diagrams** when they help explain. Originals take priority.
 - End with a single **"Questões de Fixação"** section, grouped by topic, followed by a separate **"Gabarito Comentado"** section (each answer explained), starting on a new page so the user doesn't see answers by accident. Consolidated: more and deeper questions; review: shorter, rapid-fire questions.
+- **Every question must be objective (multiple choice) with exactly 5 alternatives (A–E)** and a single correct answer. No open-ended, true/false, or fill-in questions. Make distractors plausible (common confusions from the material), vary the position of the correct letter, and avoid "all/none of the above" unless the material justifies it. The answer key gives the correct letter and explains why it is right and why the main distractors are wrong.
 
 ## Building the file
 
@@ -84,7 +85,7 @@ Build the handout, then report the saved path(s).
   #tags column:3
   ```
 - Tags: one per topic, slugified (e.g. `termodinamica::primeira_lei`). No tabs or newlines inside fields (use `<br>` for line breaks).
-- Content: every question from "Questões de Fixação" (answer = short commented answer). In **review** mode also add cards for key definitions and formulas.
+- Content: every question from "Questões de Fixação" (front = statement + the 5 alternatives; back = correct letter + short comment). In **review** mode also add cards for key definitions and formulas.
 - After generating, give a short import guide: Anki → Arquivo → Importar → choose the .txt → check "Separado por: Tabulação" and that field 3 maps to Tags → Importar.
 
 ## Final message
